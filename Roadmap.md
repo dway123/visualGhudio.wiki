@@ -6,11 +6,16 @@
 5. Normalize data
 6. Put it into the database
 
-## For the database, MongoDB
+## What to put in DB
 * repository ID
 * commit messages, commit date
 * push date
 * languages
+
+## DB schema
+* unique_id
+* repo_metadata - [repo_id, repo_name, language_url, number_lines]
+* languages - [language as key, % as value]
 
 ## Resources
 * [EventTypes](https://developer.github.com/v3/activity/events/types/#pushevent)
