@@ -14,6 +14,7 @@
 
 ## DB schema
 * unique_id
+* timestamp
 * repo_metadata - [repo_id, repo_name, language_url, number_lines]
 * languages - [language as key, % as value]
 
