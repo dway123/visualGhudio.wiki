@@ -18,6 +18,15 @@
 * repo_metadata - [repo_id, repo_name, language_url, number_lines]
 * languages - [language as key, % as value]
 
+## Implementation
+```python
+# Build entry and insert it to the db
+repo_metadata = build_repo_metadata(repo_id, repo_name, language_url, number_lines)
+entry = build_entry(delayed_time, repo_metadata, language_frequency)
+database = db.Database()
+database.insert(entry)
+```
+
 ## Resources
 * [EventTypes](https://developer.github.com/v3/activity/events/types/#pushevent)
 * [commit example json](https://api.github.com/repos/ShivamKukreja/json-to-yaml/commits/eabd2a90a174a90d02525354f531ba835f537253)
